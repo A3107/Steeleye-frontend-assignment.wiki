@@ -1,4 +1,4 @@
-1. Explain what the simple List component does.
+**1. Explain what the simple List component does.**
 
 
 This List Component is used to display an unordered List with some texts as List items.
@@ -9,7 +9,8 @@ The user can click on an item and it will get selected and will get background c
 ***
 
 ***
-2. What problem / warnings are there with code?
+
+**2. What problem / warnings are there with code?**
 
 
 Syntax Error in 
